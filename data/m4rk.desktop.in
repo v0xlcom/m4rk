@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=m4rk
+GenericName=Markdown editor
+Comment=Read and edit Markdown with sticky table headers
+Exec=@EXEC@ %f
+Terminal=false
+Categories=Office;TextEditor;
+MimeType=text/markdown;text/x-markdown;text/x-web-markdown;
+StartupNotify=true
