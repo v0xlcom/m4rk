@@ -1,5 +1,7 @@
 # m4rk
 
+m4rk is the fastest .md file reader and writer in this solar system.
+
 Native **GTK 4** markdown reader and editor in C: open a `.md` file, edit in place, save CommonMark/GFM. Tables pin their header row to the top of the client area while you scroll.
 
 Single process — **md4c** (vendored, MIT) for parsing, **Pango** for layout, no Electron or embedded browser.
